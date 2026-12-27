@@ -1,0 +1,60 @@
+{
+  "numero": 125,
+  "modelo": "Mundo da Criança",
+  "nicho": "Brinquedos",
+  "estilo": "Vibrante e direto",
+  "nome_negocio": "BrincaFeliz",
+  "titulo": "Brinquedos que desenvolvem e divertem",
+  "subtitulo": "Educativos, eletrônicos e clássicos para todas as idades.",
+  "preco": "A partir de R$ 29,90",
+  "texto_botao": "Ver brinquedos",
+  "cor_principal": "#0284c7",
+  "foto_capa": "foto-capa.webp",
+  "servicos": [
+    {
+      "titulo": "Comece sem compromisso",
+      "texto": "Primeira conversa gratuita, sem pressão e sem letra miúda."
+    },
+    {
+      "titulo": "Equipe especializada",
+      "texto": "Profissionais experientes cuidando de cada detalhe."
+    },
+    {
+      "titulo": "Garantia de verdade",
+      "texto": "Se algo sair do combinado, a gente resolve."
+    }
+  ],
+  "depoimentos": [
+    {
+      "texto": "Atendimento impecável do começo ao fim. Recomendo de olhos fechados.",
+      "autor": "Cliente verificado"
+    },
+    {
+      "texto": "Superou tudo o que eu esperava. Virou minha primeira escolha.",
+      "autor": "Cliente verificado"
+    },
+    {
+      "texto": "Preço justo, qualidade alta e entrega no prazo combinado.",
+      "autor": "Cliente verificado"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Como começo?",
+      "resposta": "Toque no botão principal e fale com a equipe. Em poucos minutos você recebe todas as informações."
+    },
+    {
+      "pergunta": "Quais as formas de pagamento?",
+      "resposta": "Pix, cartão de crédito e boleto, com confirmação imediata."
+    },
+    {
+      "pergunta": "E se eu não gostar?",
+      "resposta": "Você tem garantia e suporte em português para resolver qualquer problema."
+    }
+  ],
+  "contato": {
+    "texto": "Atendimento em horário comercial, resposta rápida no WhatsApp e orçamento sem compromisso.",
+    "botao": "Ver brinquedos",
+    "whatsapp": ""
+  }
+}
