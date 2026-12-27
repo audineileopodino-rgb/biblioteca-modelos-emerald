@@ -1,0 +1,60 @@
+{
+  "numero": 44,
+  "modelo": "Vida Leve",
+  "nicho": "Marmita Saudável",
+  "estilo": "Clean profissional",
+  "nome_negocio": "Marmita Fit",
+  "titulo": "Comida saudável pronta, sem você cozinhar",
+  "subtitulo": "Cardápio semanal variado, entregue congelado ou fresquinho.",
+  "preco": "A partir de R$ 18,90",
+  "texto_botao": "Montar meu plano",
+  "cor_principal": "#7c3aed",
+  "foto_capa": "foto-capa.webp",
+  "servicos": [
+    {
+      "titulo": "Comece sem compromisso",
+      "texto": "Primeira conversa gratuita, sem pressão e sem letra miúda."
+    },
+    {
+      "titulo": "Equipe especializada",
+      "texto": "Profissionais experientes cuidando de cada detalhe."
+    },
+    {
+      "titulo": "Garantia de verdade",
+      "texto": "Se algo sair do combinado, a gente resolve."
+    }
+  ],
+  "depoimentos": [
+    {
+      "texto": "Atendimento impecável do começo ao fim. Recomendo de olhos fechados.",
+      "autor": "Cliente verificado"
+    },
+    {
+      "texto": "Superou tudo o que eu esperava. Virou minha primeira escolha.",
+      "autor": "Cliente verificado"
+    },
+    {
+      "texto": "Preço justo, qualidade alta e entrega no prazo combinado.",
+      "autor": "Cliente verificado"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Como começo?",
+      "resposta": "Toque no botão principal e fale com a equipe. Em poucos minutos você recebe todas as informações."
+    },
+    {
+      "pergunta": "Quais as formas de pagamento?",
+      "resposta": "Pix, cartão de crédito e boleto, com confirmação imediata."
+    },
+    {
+      "pergunta": "E se eu não gostar?",
+      "resposta": "Você tem garantia e suporte em português para resolver qualquer problema."
+    }
+  ],
+  "contato": {
+    "texto": "Atendimento em horário comercial, resposta rápida no WhatsApp e orçamento sem compromisso.",
+    "botao": "Montar meu plano",
+    "whatsapp": ""
+  }
+}
