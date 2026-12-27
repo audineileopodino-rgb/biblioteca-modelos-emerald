@@ -1,0 +1,60 @@
+{
+  "numero": 117,
+  "modelo": "Olho Vivo",
+  "nicho": "Segurança Eletrônica",
+  "estilo": "Vibrante e direto",
+  "nome_negocio": "VigiaTech",
+  "titulo": "Sua casa monitorada 24 horas",
+  "subtitulo": "Câmeras, alarmes e cerca elétrica com aplicativo no celular.",
+  "preco": "A partir de R$ 99,00/mês",
+  "texto_botao": "Pedir orçamento",
+  "cor_principal": "#0891b2",
+  "foto_capa": "foto-capa.webp",
+  "servicos": [
+    {
+      "titulo": "Agendamento fácil",
+      "texto": "Marque pelo celular em menos de um minuto."
+    },
+    {
+      "titulo": "Resultado que aparece",
+      "texto": "Você vê a diferença já no primeiro atendimento."
+    },
+    {
+      "titulo": "Pagamento facilitado",
+      "texto": "Pix, cartão e parcelamento que cabe no bolso."
+    }
+  ],
+  "depoimentos": [
+    {
+      "texto": "Atendimento impecável do começo ao fim. Recomendo de olhos fechados.",
+      "autor": "Cliente verificado"
+    },
+    {
+      "texto": "Superou tudo o que eu esperava. Virou minha primeira escolha.",
+      "autor": "Cliente verificado"
+    },
+    {
+      "texto": "Preço justo, qualidade alta e entrega no prazo combinado.",
+      "autor": "Cliente verificado"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Como começo?",
+      "resposta": "Toque no botão principal e fale com a equipe. Em poucos minutos você recebe todas as informações."
+    },
+    {
+      "pergunta": "Quais as formas de pagamento?",
+      "resposta": "Pix, cartão de crédito e boleto, com confirmação imediata."
+    },
+    {
+      "pergunta": "E se eu não gostar?",
+      "resposta": "Você tem garantia e suporte em português para resolver qualquer problema."
+    }
+  ],
+  "contato": {
+    "texto": "Atendimento em horário comercial, resposta rápida no WhatsApp e orçamento sem compromisso.",
+    "botao": "Pedir orçamento",
+    "whatsapp": ""
+  }
+}

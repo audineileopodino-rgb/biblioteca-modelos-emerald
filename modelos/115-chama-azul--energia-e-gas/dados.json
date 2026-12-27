@@ -1,0 +1,60 @@
+{
+  "numero": 115,
+  "modelo": "Chama Azul",
+  "nicho": "Energia e Gás",
+  "estilo": "Moderno acolhedor",
+  "nome_negocio": "Gás Rápido",
+  "titulo": "Seu gás acabou? Chegamos em 30 minutos",
+  "subtitulo": "Botijão entregue e instalado com segurança, todos os dias até 22h.",
+  "preco": "Peça pelo WhatsApp",
+  "texto_botao": "Pedir gás",
+  "cor_principal": "#0d9488",
+  "foto_capa": "foto-capa.webp",
+  "servicos": [
+    {
+      "titulo": "Atendimento dedicado",
+      "texto": "Resposta rápida e acompanhamento do início ao fim."
+    },
+    {
+      "titulo": "Qualidade comprovada",
+      "texto": "Processo testado e resultado que você pode conferir."
+    },
+    {
+      "titulo": "Preço transparente",
+      "texto": "Você sabe exatamente quanto paga, sem surpresa."
+    }
+  ],
+  "depoimentos": [
+    {
+      "texto": "Atendimento impecável do começo ao fim. Recomendo de olhos fechados.",
+      "autor": "Cliente verificado"
+    },
+    {
+      "texto": "Superou tudo o que eu esperava. Virou minha primeira escolha.",
+      "autor": "Cliente verificado"
+    },
+    {
+      "texto": "Preço justo, qualidade alta e entrega no prazo combinado.",
+      "autor": "Cliente verificado"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Como começo?",
+      "resposta": "Toque no botão principal e fale com a equipe. Em poucos minutos você recebe todas as informações."
+    },
+    {
+      "pergunta": "Quais as formas de pagamento?",
+      "resposta": "Pix, cartão de crédito e boleto, com confirmação imediata."
+    },
+    {
+      "pergunta": "E se eu não gostar?",
+      "resposta": "Você tem garantia e suporte em português para resolver qualquer problema."
+    }
+  ],
+  "contato": {
+    "texto": "Atendimento em horário comercial, resposta rápida no WhatsApp e orçamento sem compromisso.",
+    "botao": "Pedir gás",
+    "whatsapp": ""
+  }
+}
