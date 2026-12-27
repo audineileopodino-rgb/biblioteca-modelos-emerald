@@ -1,0 +1,60 @@
+{
+  "numero": 87,
+  "modelo": "Descanso Merecido",
+  "nicho": "Hotel e Pousada",
+  "estilo": "Acolhedor e confiável",
+  "nome_negocio": "Pousada Recanto",
+  "titulo": "Acorde com o som da natureza",
+  "subtitulo": "Quartos aconchegantes, café da manhã colonial e piscina aquecida.",
+  "preco": "Diárias a partir de R$ 249,00",
+  "texto_botao": "Reservar quarto",
+  "cor_principal": "#0d9488",
+  "foto_capa": "foto-capa.webp",
+  "servicos": [
+    {
+      "titulo": "Agendamento fácil",
+      "texto": "Marque pelo celular em menos de um minuto."
+    },
+    {
+      "titulo": "Resultado que aparece",
+      "texto": "Você vê a diferença já no primeiro atendimento."
+    },
+    {
+      "titulo": "Pagamento facilitado",
+      "texto": "Pix, cartão e parcelamento que cabe no bolso."
+    }
+  ],
+  "depoimentos": [
+    {
+      "texto": "Atendimento impecável do começo ao fim. Recomendo de olhos fechados.",
+      "autor": "Cliente verificado"
+    },
+    {
+      "texto": "Superou tudo o que eu esperava. Virou minha primeira escolha.",
+      "autor": "Cliente verificado"
+    },
+    {
+      "texto": "Preço justo, qualidade alta e entrega no prazo combinado.",
+      "autor": "Cliente verificado"
+    }
+  ],
+  "perguntas": [
+    {
+      "pergunta": "Como começo?",
+      "resposta": "Toque no botão principal e fale com a equipe. Em poucos minutos você recebe todas as informações."
+    },
+    {
+      "pergunta": "Quais as formas de pagamento?",
+      "resposta": "Pix, cartão de crédito e boleto, com confirmação imediata."
+    },
+    {
+      "pergunta": "E se eu não gostar?",
+      "resposta": "Você tem garantia e suporte em português para resolver qualquer problema."
+    }
+  ],
+  "contato": {
+    "texto": "Atendimento em horário comercial, resposta rápida no WhatsApp e orçamento sem compromisso.",
+    "botao": "Reservar quarto",
+    "whatsapp": ""
+  }
+}
