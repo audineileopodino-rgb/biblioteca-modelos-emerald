@@ -1,0 +1,9 @@
+Claude, construa o novo Editor de Vídeos da Emerald Agency a partir da especificação completa que está no arquivo ESPEC-EDITOR-VIDEO.md (mesma pasta/repositório deste prompt). Não é um pedido solto: a spec traz, função por função, o mapa da tela, os botões exatos, o fluxo do cliente, o motor sugerido, o custo em créditos e o teste de aceitação.
+
+Arquitetura obrigatória: o botão "Editor de vídeo" do menu abre DIRETO uma única página — o Video Studio — com tudo dentro (prévia, painéis e linha do tempo multipista). São 27 funções; estão FORA, por decisão do dono: o Modo Diretor, o Design Studio/canvas infinito e o modelo Sora. Nada de lives.
+
+Execute FASE POR FASE, na ordem da seção 5 da spec (Fase 1: página + linha do tempo + base; Fase 2: áudio e legenda; Fase 3: geração de vídeo; Fase 4: IA sobre o clipe; Fase 5: imagem; Fase 6: gravação e inteligência; Fase 7: exportação, créditos e testes finais). Dentro de cada fase, faça uma função por vez, até o fim, e teste como cliente novo usando o teste de aceitação da spec antes de passar para a próxima. NÃO pare até terminar as 7 fases: se uma função travar, anote o motivo no relatório e siga para a seguinte.
+
+Regras que valem em todas as fases: custo sempre em créditos e sempre exibido ANTES de cada ação paga (crédito = US$ 0,01; nunca dólar); nunca mostre ao cliente o nome do modelo ou provedor por trás — a marca que ele vê é Emerald Agency; interface completa nos 4 idiomas (pt-BR, en-US, es, it); a clonagem de voz reutiliza o módulo Meu Clone que já existe, não crie outro sistema; o que depender do dono (chave/saldo da fal.ai, biblioteca de músicas licenciadas, aprovação dos templates) deixe anotado como DEPENDE DO DONO, sem travar o restante.
+
+Ao finalizar todas as fases, me avise com a lista do que foi construído e testado, função por função, e do que ficou dependendo de mim.
