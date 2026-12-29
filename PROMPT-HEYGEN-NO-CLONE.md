@@ -1,0 +1,11 @@
+Claude, tarefa no módulo Clone Digital da Emerald Agency: ligar a HeyGen, que o dono acabou de contratar, trabalhando JUNTO com a fal.ai — cada uma no seu papel, sem duplicar função.
+
+Como fica a divisão (decisão do dono, 29 dez 2026):
+
+1. HEYGEN = o clone falando (carro-chefe do módulo). Tudo que é o clone da pessoa falando para a câmera sai pela HeyGen (Avatar V): criar o avatar a partir das fotos/vídeo de consentimento do cliente, clonar a voz dele, e gerar os vídeos do clone falando com sincronização de boca de alto nível. A chave já está (ou estará) no segredo HEYGEN_API_KEY — usar o nome exato do segredo que já existe no projeto, sem pedir a chave ao cliente nunca.
+2. FAL.AI = todo o resto: gerar as imagens e cenários, os vídeos de apoio (B-roll e cenas em que o clone aparece em ação, com os modelos de vídeo já usados no editor), upscale, remoção de fundo, e o que mais o módulo precisar fora do clone falando.
+3. NÍVEIS DO CLONE (ligar com o que já existe na tela): Premium = HeyGen (máxima qualidade, é o padrão de venda); Econômico = caminho atual pela fal.ai. O preço em créditos por segundo de cada nível já está definido na tela do módulo — manter, só garantir que cada nível usa o motor certo e que o custo real de cada motor cabe na margem (admin mostra custo por provedor, cliente nunca vê provedor nem dólar).
+4. FLUXO DO CLIENTE (tudo automático, ele só escolhe e aprova): enviar fotos/vídeo → criar avatar na HeyGen → prévia curta da voz para aprovação → digitar ou gravar o roteiro → gerar → Revisor confere (boca sincronizada, sem deformação) → entregar. Se a HeyGen falhar ou estiver sem saldo, NÃO travar o cliente: cair para o caminho da fal.ai avisando só "gerando em qualidade padrão", e registrar a troca no admin (a Central de Saldos da Tarefa 14 cuida dos alertas).
+5. SEGURANÇA: avatar e voz de uma pessoa só com o vídeo de consentimento dela gravado no fluxo (como o curso de referência faz); nenhum cliente acessa o avatar de outro; a chave da HeyGen vive só nos segredos do servidor.
+
+Quando terminar, me avise: onde a HeyGen entrou (criação de avatar, voz, geração), como ficou a divisão com a fal.ai, quanto custa em créditos cada nível na prática, e o teste feito (um clone curto gerado pela HeyGen de ponta a ponta).
