@@ -11,10 +11,11 @@ Regras permanentes: executar um item por vez, na ordem; não alterar nenhum trei
 - **Fazer:** em TODAS as telas da plataforma, a página deve travar na largura do aparelho: sem rolagem lateral, sem conteúdo cortado, em celular, tablet e computador. Revisar tela por tela (começar por Clone, Editor e Painel) procurando elementos com largura fixa maior que a tela.
 - **Aceite:** abrir Clone, Editor, Painel, Loja, Mini Apps e Campanhas num celular (ou emulação de celular): nada corta à direita e a página não se move para os lados.
 
-## Item 2 — Conteúdo interno dos mini apps não traduz
-- **Evidência:** no catálogo em inglês, título e descrição do tema traduzem, mas o conteúdo interno do app aberto continua em português ("Olá! Que bom te ver por aqui.", "Abrir a Aula 1"). Confirmado na auditoria de 29/12 e na reauditoria de 30/12. O agente Tradutor, testado em conversa, também não soube garantir a tradução do conteúdo interno.
-- **Fazer:** o conteúdo interno dos mini apps (boas-vindas, aulas, textos, botões internos) deve ser gerado/traduzido no idioma escolhido pelo cliente (pt-BR, en-US, es, it), igual ao catálogo.
-- **Aceite:** abrir o mesmo mini app nos 4 idiomas: todo o conteúdo interno muda de idioma, não só título/descrição.
+## Item 2 — Conteúdo interno dos mini apps não traduz NA PLATAFORMA (o conteúdo traduzido já existe pronto)
+- **Evidência:** na plataforma, no catálogo em inglês, título e descrição do tema traduzem, mas o conteúdo interno do app aberto continua em português ("Olá! Que bom te ver por aqui.", "Abrir a Aula 1"). Confirmado na auditoria de 29/12 e na reauditoria de 30/12. O agente Tradutor, testado em conversa, também não soube garantir a tradução do conteúdo interno.
+- **IMPORTANTE — o conteúdo traduzido JÁ EXISTE:** no módulo Emerald Mini Apps construído pela Muse (repositório audineileopodino-rgb/emerald-mini-apps), o conteúdo interno dos 54 temas está nos 4 idiomas: boas-vindas, títulos e textos das aulas, passo a passo, quiz, progresso, seções internas e narração em áudio em pt/es/en/it (conferido em 30/12 em dupla leitura do código: data.ts, lessons.ts, audio-manifest.ts, App.tsx). Não é para traduzir do zero: é para a plataforma usar/implantar esse conteúdo e essa estrutura.
+- **Fazer:** na plataforma, ao trocar o idioma, o conteúdo interno dos mini apps deve vir das versões já prontas nos 4 idiomas (mesma estrutura do módulo: conteúdo por idioma, salvamento por idioma). Textos que o próprio cliente digitar/salvar ficam no idioma em que ele escrever (comportamento aceitável, igual ao módulo).
+- **Aceite:** abrir o mesmo mini app nos 4 idiomas na plataforma: todo o conteúdo interno muda de idioma, não só título/descrição.
 
 ## Item 3 — Editor de vídeos: "Pedir ao Gerente" e "Ouvir ajuda" mortos
 - **Evidência:** em /editor-video, clicar em "Pedir ao Gerente" não abre painel nem diálogo; clicar em "Ouvir ajuda" não toca nada. Confirmado em 29/12 e reconfirmado em 30/12.
