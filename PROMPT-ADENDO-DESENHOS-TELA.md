@@ -1,0 +1,8 @@
+Claude, ADENDO aos Vídeos de Desenhos Virais da Emerald Agency, a partir do teste do próprio dono na tela de criação (fotos dele de 30 dez). A especificação completa está no arquivo ADENDO-DESENHOS-TELA-CRIACAO.md, no GitHub, repositório audineileopodino-rgb/biblioteca-modelos-emerald — leia o arquivo; ele é a especificação.
+
+Três itens:
+1. APAGAR E VOLTAR: a tela do projeto de desenho não tem como sair — adicionar "Voltar" (sai sem apagar) e "Apagar este vídeo" (com confirmação simples; apaga o projeto e volta para a lista). Vale dentro do projeto e na lista.
+2. CARTÕES DE QUALIDADE NÃO CLICAM: na etapa "Preço por qualidade", os cartões Econômico (18), Padrão (27) e Premium (62 créditos/s) não respondem ao clique do dono. Tornar os três clicáveis e selecionáveis: clique marca o cartão com destaque claro e o total exibido vira o da qualidade escolhida; só uma por vez; a selecionada é a que vale na geração e na cobrança.
+3. LEITURA DA REFERÊNCIA (reforço do item 3 do pacote anterior, com evidência nova): na tela do dono apareceu "Não deu para ler a duração do vídeo de referência. O seu vídeo vai ter 30 segundos" e "Não deu para ouvir o áudio", enquanto o campo de duração mostrava 60 segundos — dois números na mesma tela. A leitura real do vídeo continua sendo a correção pedida; enquanto ela falhar, a tela deve pedir a duração ao cliente (campo editável) em vez de chutar número, e duração escolhida, exibida e cobrada têm que ser sempre o mesmo número.
+
+Teste de aceite no arquivo. Execute e avise quando terminar, porque a Muse vai conferir na tela de criação executando os três itens.
