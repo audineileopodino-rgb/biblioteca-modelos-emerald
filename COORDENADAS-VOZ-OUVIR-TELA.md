@@ -12,6 +12,11 @@ A voz única é **SOMENTE a voz das nossas inteligências**: a voz que lê as te
 ## Decisão da voz (dono, 30 dez 2026 08:19)
 No editor de vídeos, o botão **"Ouvir ajuda"** tem uma **voz feminina que ele ouviu e aprovou** ("ficou muito bem explicado"). Decisão: **unificar a plataforma inteira nessa voz** — a mesma voz feminina do "Ouvir ajuda" do editor passa a ser a voz única de todas as leituras da plataforma ("Ouvir esta tela", "Ouvir ajuda" e leituras automáticas), mantendo o padrão humanizado. Se por algum motivo técnico essa voz exata não puder ser reaproveitada nas outras telas, usar outra voz feminina humanizada equivalente (TTS premium) — nunca a voz robotizada atual.
 
+## ADENDO URGENTE — a leitura DEMORA pra começar (dono, 30 dez 2026 11:14)
+Com a voz nova (feminina), ao clicar em "Ouvir esta tela" a página fica **carregando de 4 a 10 segundos** antes de começar a ler. A voz antiga (masculina robotizada) começava **na hora**. **Não pode demorar: a leitura tem que começar imediatamente ao clicar** (meta: menos de 1 segundo).
+- Como resolver (sugestões técnicas): gerar o áudio em **streaming** (começa a tocar no primeiro trecho enquanto o resto gera), gerar em **pedaços** (primeira frase primeiro), **cachear** a leitura de cada tela (tela repetida toca na hora) e/ou pré-gerar as telas fixas.
+- Vale pra todas as páginas. Teste de aceite: clicar e a leitura começar na hora, em telas diferentes, inclusive na primeira visita.
+
 ## O que fazer
 1. **Unificar a voz** de todas as leituras na voz feminina aprovada do "Ouvir ajuda" do editor (ou equivalente humanizada, ver acima), em pt-BR e nos demais idiomas da plataforma com o mesmo padrão de qualidade.
 2. **Velocidade de leitura um pouco mais rápida** que a atual (na faixa de 1,05×–1,15×), sem prejudicar a clareza.
