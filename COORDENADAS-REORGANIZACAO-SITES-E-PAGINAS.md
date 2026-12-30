@@ -35,6 +35,9 @@ Nada de tela única misturando os dois, nem outros módulos dentro.
 ### 5. Regra de nomes (vale pra plataforma inteira)
 Todo botão e item de menu tem que dizer exatamente o que a pessoa encontra ao clicar — nome que dispensa explicação. Se um nome precisa de texto explicando o que é, o nome está errado. Revisar os nomes das duas telas novas e dos itens movidos com essa regra.
 
+## CLÁUSULA DE PROTEÇÃO — nenhuma função se perde (dono, 30 dez 15:37)
+Esta reorganização muda **organização e nomes — NÃO remove função nenhuma**. Antes de mexer, levantar a lista de TODAS as funções atuais da plataforma; depois de reorganizar, conferir a lista inteira: **toda função que existe hoje precisa continuar existindo e acessível em algum lugar do novo desenho** (menu, tela ou fluxo). Se alguma função não couber no desenho novo, ela NÃO é apagada: ela ganha um lugar claro e o caso é relatado. Teste de aceite inclui essa conferência função por função.
+
 ## O que NÃO muda
 - A Biblioteca de Modelos continua existindo como acervo (os 130 modelos), agora exibida separada por tipo dentro de cada tela (página de vendas em "Páginas de vendas", site em "Sites").
 - Preços e fluxos de criação continuam os mesmos; muda a organização e os nomes, não o motor.
