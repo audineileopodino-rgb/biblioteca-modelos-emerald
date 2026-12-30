@@ -5,6 +5,10 @@
 ## O que o dono disse (30 dez 2026, 08:13)
 O botão **"Ouvir esta tela"** existe e **funciona perfeitamente** — o problema é a **voz do locutor: muito robotizada**. Ele pede: **voz mais humanizada e leitura um pouco mais rápida**.
 
+## ESCOPO — MUITO IMPORTANTE (dono, 30 dez 2026 08:20)
+A voz única é **SOMENTE a voz das nossas inteligências**: a voz que lê as telas ("Ouvir esta tela", "Ouvir ajuda") e a voz com que os agentes/Vektor falam com o cliente.
+**NÃO trocar — perigo apontado pelo dono:** as vozes de CONTEÚDO gerado pros clientes: narradores/locutores dos vídeos do editor, narradores das aulas dos mini apps, narração dos Desenhos Virais, vozes dos clones e qualquer voz que faça parte de um produto/vídeo gerado. Essas vozes são escolha de cada projeto/cliente e ficam exatamente como estão.
+
 ## Decisão da voz (dono, 30 dez 2026 08:19)
 No editor de vídeos, o botão **"Ouvir ajuda"** tem uma **voz feminina que ele ouviu e aprovou** ("ficou muito bem explicado"). Decisão: **unificar a plataforma inteira nessa voz** — a mesma voz feminina do "Ouvir ajuda" do editor passa a ser a voz única de todas as leituras da plataforma ("Ouvir esta tela", "Ouvir ajuda" e leituras automáticas), mantendo o padrão humanizado. Se por algum motivo técnico essa voz exata não puder ser reaproveitada nas outras telas, usar outra voz feminina humanizada equivalente (TTS premium) — nunca a voz robotizada atual.
 
