@@ -2,6 +2,9 @@
 
 O dono testou a tela de criação dos Vídeos de Desenhos Virais (projeto "Borrasco") e apontou:
 
+## 0. Botão "NOVO PROJETO" na entrada (pedido dele, 13:35)
+Quem entra nos Vídeos de Desenhos Virais precisa saber na hora o que fazer: na tela inicial do módulo, um botão grande e claro **"Novo projeto"**. A pessoa clica e já começa um desenho novo, do zero, direto no fluxo de criação (colar o link de referência / falar com o Vektor / escrever a ideia). Sem esse botão, quem chega não sabe por onde começar.
+
 ## 1. Falta botão de APAGAR e VOLTAR (pedido dele)
 Se a pessoa não quer mais aquele vídeo/projeto, não há como sair: **não existe botão para apagar o projeto nem para voltar**.
 - Adicionar na tela do projeto/criação, bem visível:
