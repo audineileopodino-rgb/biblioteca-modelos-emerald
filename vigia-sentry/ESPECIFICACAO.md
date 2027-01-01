@@ -2,11 +2,14 @@
 
 Sistema de vigilância da Emerald41: o Sentry detecta os erros da plataforma
 no ar, cada bug vira um chamado numa caixa de entrada fixa (GitHub), e o
-Claude verifica essa caixa **de hora em hora**, resolve o que aparecer
-(diagnóstico + correção testada) e só publica com a aprovação do dono.
+Claude verifica essa caixa **de hora em hora**. Achando um chamado, ele
+resolve até o fim — diagnóstico, correção testada e **publicação** — e
+entrega ao dono um **relatório do que fez**. Correção que só restaura o que
+já funcionava **não precisa de aprovação para publicar**; aprovação só é
+necessária quando a correção **muda** alguma coisa em relação ao que existia.
 
-Aprovado pelo dono em 01 jan 2027, com a regra da agenda de hora em hora
-definida por ele.
+Aprovado pelo dono em 01 jan 2027, com as regras da agenda de hora em hora,
+da publicação com relatório e da retomada a cada minuto definidas por ele.
 
 ## 1. Estado atual (o que já existe)
 
@@ -36,33 +39,57 @@ atualização do mesmo chamado, com o contador subindo.
 2.3. **O Claude verifica a caixa de hora em hora** (item 3) e pega o chamado
 aberto mais grave primeiro.
 
-2.4. **O Claude resolve até a porta da publicação:** diagnostica a causa no
-código, prepara a correção em ambiente de teste e executa o fluxo inteiro
-como cliente (teste funcional de verdade — não basta a tela abrir nem o botão
-existir), deixando no chamado e na conversa: o que quebrou, a causa, o que a
-correção muda (em linguagem simples) e o resultado do teste.
+2.4. **O Claude resolve até o fim:** diagnostica a causa no código, prepara a
+correção em ambiente de teste e executa o fluxo inteiro como cliente (teste
+funcional de verdade — não basta a tela abrir nem o botão existir). Passando
+no teste, ele **publica** (item 2.5) e registra tudo no chamado.
 
-2.5. **Publica só com o "sim" do dono.** Correção 100% automática direto no
-ar não existe neste desenho, em hipótese nenhuma.
+2.5. **Publicação e aprovação (regra do dono):**
+- Se a correção **só restaura o que já funcionava** (estava funcionando,
+  quebrou, e a correção devolve ao estado anterior, sem mudar comportamento,
+  tela, preço, regra ou dado): o Claude **publica sozinho**, sem esperar
+  aprovação, e entrega o relatório do item 6.
+- Se a correção **muda alguma coisa** em relação ao que existia (comporta-
+  mento novo ou diferente, tela diferente, regra nova, mexida em pagamento,
+  saldo, dados de cliente ou segurança): ele **não publica** — deixa tudo
+  pronto e testado, explica a mudança em linguagem simples e espera o "sim"
+  do dono.
+- Na dúvida se é restauração ou mudança, tratar como **mudança** (espera o
+  dono).
 
-## 3. A agenda (regra do dono)
+## 3. A agenda (regras do dono)
 
 3.1. **De hora em hora**, o Claude verifica a caixa de entrada (issues do
-vigia no GitHub) e o resumo de erros novos do Sentry.
+vigia no GitHub) e o resumo de erros novos do Sentry. É a "ronda" horária.
 
 3.2. **Se não houver nada novo: silêncio.** Nenhum relatório, nenhuma ação —
 a verificação é leve, só de leitura, para não queimar limite do plano à toa.
 
-3.3. **Se houver chamado:** ele trabalha nele naquela mesma rodada, na ordem
-de gravidade (item 4), até deixar a correção pronta e testada esperando
-aprovação (item 2.4). Um chamado por vez, até concluir ou registrar o
-impedimento.
+3.3. **Se houver chamado:** ele trabalha nele até terminar (item 2.4/2.5).
+Enquanto houver correção em andamento, vale a retomada do item 3.4 — o
+trabalho não fica esperando a próxima hora.
 
-3.4. O mecanismo da agenda é o que o ambiente do Claude oferecer para
-sessões programadas (tarefas/rotinas agendadas). Antes de implantar, o
-Claude apresenta ao dono **como** a agenda vai rodar no ambiente dele e só
-implanta depois dessa apresentação — agenda que não roda de verdade não
-vale como implantada. O teste de aceite do item 7 cobra essa prova.
+3.4. **Retomada a cada minuto (regra do dono):** se, no meio de uma correção,
+o Claude parar de trabalhar (sessão caiu, limite, interrupção qualquer), a
+retomada é **automática a cada minuto**: ele volta sozinho de onde parou e
+continua, minuto a minuto, e **só para quando terminar e publicar** (ou
+deixar pronto esperando aprovação, no caso de mudança — item 2.5). Nada de
+correção abandonada no meio até a próxima ronda. É a mesma regra de agenda
+que o Claude já roda dentro dele (item 3.6).
+
+3.5. Terminado o chamado (publicado ou pronto esperando aprovação), na
+**próxima hora** a ronda se repete: ele volta ao GitHub verificar a caixa
+novamente, e o ciclo continua.
+
+3.6. **O mecanismo é a agenda que o Claude já usa.** O Claude já trabalha
+rodando uma agenda própria, sem parar há dias, com a regra que o dono mandou
+ele implementar dentro dele: parou de trabalhar, **um minuto depois ele
+volta**. O vigia não inventa mecanismo novo — ele acrescenta nessa mesma
+agenda duas coisas: (a) a **ronda de hora em hora no GitHub** (a caixa de
+chamados do vigia); e (b) dentro dessa ronda, quando houver correção em
+andamento, a **mesma retomada de um minuto** até terminar e publicar. Os
+testes de aceite do item 7 cobram a prova de que a ronda e a retomada estão
+rodando de verdade.
 
 ## 4. Gravidade (ordem de atendimento)
 
@@ -82,31 +109,44 @@ dia no relatório do vigia, sem acordar ninguém.
 5.1. **Nunca gastar crédito de cliente** em teste: os testes do vigia usam
 conta de teste e saldo de desenvolvimento/construção, nunca saldo de cliente.
 
-5.2. **Nunca mexer em pagamento, saldo ou dados de cliente** sem aprovação
-específica do dono para aquele caso — nem para "testar a correção".
+5.2. **Nunca mexer em pagamento, saldo ou dados de cliente** como parte de
+uma correção sem aprovação específica do dono para aquele caso — isso é
+sempre "mudança" (item 2.5), nunca restauração.
 
 5.3. **Correção que falhar no teste não publica.** O chamado registra o
-motivo em português simples e o que falta para destravar.
+motivo em português simples e o que falta para destravar; a retomada a cada
+minuto não transforma correção reprovada em publicada — se o teste falhar de
+forma definitiva, o chamado fica aberto com o motivo, aguardando o dono ou
+nova tentativa fundamentada.
 
-5.4. **Nada de correção em produção fora do fluxo:** diagnóstico e correção
-sempre em ambiente de teste; produção só recebe a correção aprovada.
+5.4. **Diagnóstico e correção sempre em ambiente de teste primeiro;**
+produção só recebe a correção que passou no teste (e, no caso de mudança, a
+que o dono aprovou).
 
 5.5. **Um bug de cada vez, sem duplicar:** chamados repetidos do mesmo erro
 são um item só, com contador e histórico.
 
 5.6. **Custo vigiado:** a verificação horária é só leitura (caixa + resumo do
 Sentry). Trabalho pesado (diagnóstico/correção) só com chamado aberto de
-verdade.
+verdade. A retomada a cada minuto só existe enquanto há correção em
+andamento — sem chamado, não há retomada.
 
-## 6. Registro (o relatório do vigia)
+## 6. Registro e relatório ao dono (obrigatório)
 
 6.1. Cada chamado guarda: detecção (quando, onde, quantos afetados), causa
-encontrada, correção preparada, resultado do teste, aprovação do dono
-(quando e por onde) e publicação (quando).
+encontrada, o que a correção fez, resultado do teste, se foi restauração
+(publicada direto) ou mudança (aguardando/obtendo aprovação), publicação
+(quando) e a conferência no ar depois de publicar.
 
-6.2. Resumo diário curto pro dono (na conversa de construção): chamados
-abertos, resolvidos aguardando aprovação, publicados e os leves do dia —
-sem chamado, sem resumo.
+6.2. **Relatório do que foi feito:** a cada chamado concluído, o dono recebe
+um relatório curto e em linguagem simples do que o Claude fez: o que
+quebrou, a causa, o que foi corrigido, o que foi testado e quando publicou.
+É esse relatório — e não um pedido de aprovação — que acompanha as
+correções de restauração.
+
+6.3. Resumo diário curto (na conversa de construção) quando houve chamado no
+dia: abertos, resolvidos e publicados, aguardando aprovação e os leves do
+dia. Sem chamado no dia, sem resumo.
 
 ## 7. Testes de aceite (provar funcionando, não só instalado)
 
@@ -118,17 +158,26 @@ do item 2.2.
 ninguém pedir (registro com data e hora), e o comportamento de silêncio
 quando não há chamado.
 
-7.3. Com o chamado de teste aberto, mostrar o ciclo completo: diagnóstico,
-correção em ambiente de teste executando o fluxo como cliente, relatório em
-linguagem simples e a trava de publicação funcionando (nada vai ao ar antes
-do "sim" do dono; com o "sim", publica e o chamado fecha com o registro).
+7.3. Com o chamado de teste aberto, mostrar o ciclo completo de uma
+**restauração**: diagnóstico, correção em ambiente de teste executando o
+fluxo como cliente, **publicação feita pelo próprio vigia** e o relatório
+do que foi feito chegando ao dono, com a conferência no ar.
 
-7.4. Repetir o erro de teste depois da publicação: o chamado não duplica —
+7.4. Simular uma correção que é **mudança** (não restauração): mostrar que
+ela **não** publica sozinha — fica pronta e testada, esperando o "sim" do
+dono, com a explicação da mudança em linguagem simples.
+
+7.5. **Prova da retomada:** interromper o Claude no meio de uma correção de
+teste e mostrar a retomada automática (a cada minuto) continuando o trabalho
+até terminar e publicar — sem ninguém chamar.
+
+7.6. Repetir o erro de teste depois da publicação: o chamado não duplica —
 atualiza o item existente ou reabre o mesmo, com o contador.
 
 ## 8. Fora do escopo
 
-- Correção automática em produção sem aprovação — proibida por desenho.
+- Publicar mudança (que não seja restauração) sem aprovação — proibida por
+  desenho (item 2.5).
 - Monitoramento de desempenho/marketing (isso é do relatório de anúncios e
   das outras rotinas, não do vigia).
 - Erros de serviços de terceiros fora da plataforma (painéis externos) — o
