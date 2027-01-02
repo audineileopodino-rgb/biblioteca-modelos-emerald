@@ -1,5 +1,13 @@
 # Implantar a Galeria de Aplicativos Prontos (Emerald41)
 
+**ORDEM DE EXECUÇÃO (instrução do dono, 01 jan 2027): NÃO comece
+este trabalho agora. A Galeria de Aplicativos Prontos só entra
+DEPOIS que você terminar as três auditorias e correções que o dono
+já te passou e que estão em andamento. Enquanto elas não estiverem
+concluídas e entregues, este pacote fica guardado — não implante
+nada dele, nem parcial. Quando as três estiverem prontas, aí sim
+comece pelo passo 1 abaixo e siga a ESPECIFICACAO.md.**
+
 Os arquivos completos estão no GitHub, na pasta
 **galeria-aplicativos-prontos**: `ESPECIFICACAO.md`,
 `FICHA-TREINAMENTO-IA.md`, este prompt, `MANIFESTO.md`, a pasta
